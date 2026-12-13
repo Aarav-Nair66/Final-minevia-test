@@ -1,0 +1,13 @@
+{
+  "name": "minevia",
+  "version": "1.0.0",
+  "description": "Minevia - live 1.8.9 Minecraft tier testing platform",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: minevia
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: OWNER_USERNAME
+        value: MineviaOwner
+      - key: OWNER_PASSWORD
+        sync: false
